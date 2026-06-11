@@ -1,0 +1,35 @@
+# Java / Maven
+gaokao-server/target/
+*.class
+*.jar
+*.war
+
+# Node
+gaokao-uniapp/node_modules/
+gaokao-uniapp/dist/
+
+# Python
+gaokao-crawler/__pycache__/
+gaokao-crawler/data/crawl_progress.json
+*.pyc
+
+# Logs
+*.log
+crawl.log
+backend.log
+nohup.out
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# System
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+start_crawler.bat
+gaokao-uniapp/vite.config.ts

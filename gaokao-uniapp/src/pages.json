@@ -1,0 +1,45 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": { "navigationBarTitleText": "高考志愿助手" }
+    },
+    {
+      "path": "pages/university/list",
+      "style": { "navigationBarTitleText": "院校查询" }
+    },
+    {
+      "path": "pages/university/detail",
+      "style": { "navigationBarTitleText": "院校详情" }
+    },
+    {
+      "path": "pages/score/query",
+      "style": { "navigationBarTitleText": "分数线查询" }
+    },
+    {
+      "path": "pages/volunteer/input",
+      "style": { "navigationBarTitleText": "智能填报" }
+    },
+    {
+      "path": "pages/volunteer/result",
+      "style": { "navigationBarTitleText": "推荐方案" }
+    },
+    {
+      "path": "pages/user/index",
+      "style": { "navigationBarTitleText": "个人中心" }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarBackgroundColor": "#2563eb",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "高考志愿助手",
+    "backgroundColor": "#f5f6fa"
+  },
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^SchoolCard": "@/components/SchoolCard.vue",
+      "^EmptyState": "@/components/EmptyState.vue"
+    }
+  }
+}
